@@ -1,0 +1,24 @@
+# Virtual environment
+myenv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+model/
+
+# Data files
+data/
+
+# Environment files
+.env
+.kaggle/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
